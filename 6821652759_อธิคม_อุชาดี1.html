@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>สมัครสมาชิก</title>
+</head>
+<body>
+
+<h1>กรอกข้อมูลผู้สมัครบัญชี</h1>
+<p>ตรวจสอบข้อมูลให้ถูกต้อง โดยเฉพาะช่องที่มีเครื่องหมาย *</p>
+
+<h2>สมัครสมาชิก</h2>
+<fieldset>
+  <legend>ข้อมูลบัญชี</legend>
+
+<label>ชื่อบัญชี (Username)<span>*</span></label><br>
+<p> ข้อควรระวัง !! : ชื่อบัญชีไม่สามารถเปลี่ยนแปลงได้ในภายหลัง กรุณาตรวจสอบการตั้งชื่อให้ถูกต้อง
+  <br>ชื่อบัญชีสามารถใช้ได้เฉพาะตัวอักษร (a - z) และ ตัวเลข (0 - 9) เท่านั้น!!! 
+</p>
+<input type="text" name="username" pattern="[a-z0-9]+"
+       title="ชื่อบัญชีสามารถใช้ได้เฉพาะตัวอักษร (a-z) และตัวเลข (0-9) เท่านั้น"
+       placeholder="กรอกชื่อบัญชี"
+</bodyrequired><br><br>
+
+<label>รหัสผ่าน <span>*</span></label><br>
+<input type="password" name="password" placeholder="กรอกรหัสผ่าน"><br><br>
+
+<label>ยืนยันรหัสผ่าน <span>*</span></label><br>
+<input type="password" name="confirm_password" placeholder="ยืนยันรหัสผ่าน"><br><br>
+
+<label>อีเมล <span>*</span></label><br>
+<input type="email" name="email" placeholder="กรอกอีเมล"><br>
+
+<p>กรุณาตรวจสอบความถูกต้องของที่อยู่อีเมลให้ถูกต้อง เนื่องจากระบบจะส่งลิงก์เพื่อยืนยันการสมัครใช้งาน
+<br>ไปที่อีเมลดังกล่าว
+</p>
+<p>ข้อควรระวัง : อีเมลไม่สามารถเปลี่ยนแปลงได้ภายหลัง</p>
+<input type="email" name="email_confirm"><br><br>
+</fieldset>
+
+<form>
+  <fieldset>
+    <legend>ข้อมูลทั่วไป
+    </legend>
+    <label>ชื่อ <span>*</span></label><br>
+    <input type="text" name="firstname" required><br><br>
+
+    <label>นามสกุล <span>*</span></label><br>
+    <input type="text" name="lastname" required><br><br>
+
+    <label>เพศ</label><br>
+    <select name="gender">
+        <option value="">ไม่ระบุ</option>
+        <option value="ชาย">ชาย</option>
+        <option value="หญิง">หญิง</option>
+    </select><br><br>
+
+    <label>วันเดือนปีเกิด (ปี ค.ศ.)</label><br>
+    <input type="date" name="birthday"><br><br>
+
+    <label>ระดับการศึกษา</label><br>
+    <select name="education">
+        <option value="">ไม่ระบุ</option>
+    </select><br><br>
+
+    <label>หน่วยงาน/โรงเรียน/มหาวิทยาลัย/สถาบัน/อื่น ๆ</label><br>
+    <input type="text" name="organization"><br><br>
+
+    <label>ประเทศ</label><br>
+    <input type="text" name="country" value="Thailand"><br><br>
+
+    <label>จังหวัด</label><br>
+    <input type="text" name="province"><br><br>
+  </fieldset>
+
+<fieldset>
+    <legend>ข้อมูลที่อยู่</legend>
+    <label>ที่อยู่</label><br>
+    <textarea name="address" rows="3" cols="30"></textarea><br><br>
+
+    <label>ตำบล/แขวง</label>
+    <input type="text" name="subdistrict">
+
+    <label>อำเภอ/เขต</label>
+    <input type="text" name="district"><br><br>
+
+    <label>รหัสไปรษณีย์</label><br>
+    <input type="text" name="postcode"><br><br>
+</fieldset>
+    <a href="#">« กลับไปยังหน้าลงชื่อเข้าใช้</a><br><br>
+
+    <button type="submit">สมัครสมาชิก</button>
+</form>
